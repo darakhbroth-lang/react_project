@@ -1,0 +1,32 @@
+export const ProductData=[
+    {
+        id:1,
+        name :'Stand Blutooth',
+        image:'https://i.pinimg.com/736x/0c/4c/36/0c4c36d9f5c75cd36a1539ef3ca441c8.jpg',
+        brand:'JBL',
+        rating:4.5,
+        category:'elec',
+        price:120,
+        oriprice:130,
+    },
+    {
+        id:2,
+        name :'Stand Blutooth',
+        image:'https://i.pinimg.com/736x/dd/99/2c/dd992c9a00d2a1040081a0c006a39652.jpg',
+        brand:'JBL',
+        rating:4.5,
+        category:'elec',
+        price:120,
+        oriprice:130,
+    },
+    {
+        id:3,
+        name :'VGR Gaming',
+        image:'https://i.pinimg.com/736x/ab/36/6d/ab366dddbcd48f26d2eb8350cc1da75f.jpg',
+        brand:'VGR',
+        rating:4.5,
+        category:'gaming',
+        price:120,
+        oriprice:130,
+    },
+]
