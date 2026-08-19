@@ -9,7 +9,6 @@ export default function ProductDetail({ product, relatedProducts = [] }) {
 
   return (
     <div className="space-y-16">
-      {/* Main Product Details */}
       <div className="grid md:grid-cols-2 gap-12">
         <img 
           src={product.img} 
@@ -66,7 +65,7 @@ export default function ProductDetail({ product, relatedProducts = [] }) {
         </div>
       </div>
 
-      {/* Related Products Section */}
+
       {relatedProducts.length > 0 && (
         <section className="pt-8 border-t border-gray-200">
           <h2 className="font-display text-2xl font-bold mb-6">Related Products</h2>
@@ -80,10 +79,10 @@ export default function ProductDetail({ product, relatedProducts = [] }) {
                   <img 
                     src={item.img} 
                     alt={item.name} 
-                    className="w-full h-48 object-cover rounded-xl mb-4"
+                    className=" h-48 object-cover overflow-hidden relative rounded-xl mb-4"
                   />
                   <p className="text-xs text-gray-500 mb-1">{item.category}</p>
-                  <h3 className="font-bold text-lg mb-2 line-clamp-1">{item.name}</h3>
+                  <h3 className="font-bold text-orange-600 mb-2 line-clamp-1">{item.name}</h3>
                 </div>
                 <div className="flex items-center justify-between mt-4 pt-2 border-t">
                   <span className="font-semibold">{formatCurrency(item.price)}</span>

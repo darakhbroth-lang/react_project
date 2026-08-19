@@ -8,15 +8,15 @@ export default function CartItem({ item }) {
     <div className="flex gap-4 py-4 border-b bg-gray-900 text-white">
 
       <div className="h-24 w-24 shrink-0 overflow-hidden rounded-md bg-gray-100">
-        <img 
-          src={item.img} 
-          alt={item.name || 'Product'} 
-          className="h-full w-full object-cover" 
+       <img
+          src={item.img || item.image}
+          alt={item.name || 'Product'}
+          className="h-full w-full object-cover"
         />
       </div>
 
       <div className="flex-1">
-        <div className="flex items-start justify-between gap-2">
+        <div className="flex  justify-between ">
           <p className="text-sm leading-snug">{item.name}</p>
           <button
             onClick={() => removeItem(item.id)}
@@ -26,17 +26,17 @@ export default function CartItem({ item }) {
             Remove
           </button>
         </div>
-        <p className="font-mono text-sm text-ink/60 mt-1">{formatCurrency(item.price)}</p>
+        <p className="font-mono text-sm text-white mt-1">{formatCurrency(item.price)}</p>
 
-        <div className="flex items-center border border-ink/20 w-fit mt-2">
+        <div className="flex items-center border-0 mt-2">
           <button
             onClick={() => updateQuantity(item.id, item.quantity - 1)}
-            className="w-7 h-7 text-sm hover:bg-ink/5"
+            className="w-7 h-7 text-sm"
             aria-label="Decrease quantity"
           >
             −
           </button>
-          <span className="w-8 text-center text-sm font-mono">{item.quantity}</span>
+          <span className=" text-center text-sm font-mono">{item.quantity}</span>
           <button
             onClick={() => updateQuantity(item.id, item.quantity + 1)}
             className="w-7 h-7 text-sm hover:bg-ink/5"

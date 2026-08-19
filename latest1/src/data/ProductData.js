@@ -19,8 +19,6 @@ const products = [
     notes: ['12 Teraflops', 'Quick Resume', '4K 120FPS'],
     stock: 8,
   },
-
-  // --- SAMSUNG ---
   {
     id: '3',
     name: 'Samsung Galaxy S24 Ultra',

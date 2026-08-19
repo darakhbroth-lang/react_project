@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useProducts } from '../../context/ProductContext.jsx'
 import ProductCard from '../product/ProductCard.jsx'
 import Button from '../ui/Button.jsx'
+import Feature from './Feature.jsx'
 
 export default function Homesection() {
   const { products } = useProducts()
@@ -23,21 +24,22 @@ export default function Homesection() {
               trace back to the source.
             </p>
             <Link to="/shop">
-              <Button className="border text-white rounded">
+              <Button className="border bg-blue-700 text-white rounded">
                 Shop the collection
               </Button>
             </Link>
           </div>
         </div>
       </section>
-
+      <Feature/>
+      <div><h1 className='text-6xl text-black'>Hello user clone</h1></div>
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="flex items-end justify-between mb-10">
           <div>
             <p className="eyebrow mb-2">Reach for these first</p>
             <h2 className="font-display text-3xl">Bestsellers</h2>
           </div>
-          <Link to="/shop" className="text-sm text-ink/60 hover:text-ink hidden sm:block">
+          <Link to="/shop" className="text-sm text-white  hidden sm:block">
             View all products →
           </Link>
         </div>
